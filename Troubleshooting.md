@@ -1,5 +1,10 @@
+# OLD OLD OLD OLD OLD OLD OLD OLD OLD OLD OLD OLD
+
+
 # Troubleshooting
 Troubleshooting can be done in a series of ways. Below is a list of the current methods you can troubleshoot issues with the application.
+
+
 
 ## **Log File**
 * For a quick and easy solution, turn on `verboseLogging` under advanced in the preferences menu and check the `main.log` file for any errors or information that can help. You can find your log path [here](https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/FAQs#2-how-to-find-the-log-file).
