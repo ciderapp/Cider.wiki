@@ -1,7 +1,7 @@
 #### How to Find the Application Data Directory
 
 The location of your application data varies depending on your operating system.
-* For Windows-based operating systems, the path is `%APPDATA%/Apple Music/`
+* For Windows-based operating systems, the path is `%APPDATA%/Cider/`
 * For Linux users, the AppData can be found in `.config/Cider/`.
 * For macOS the path is `Library/Application Support/Cider/`.
 
@@ -27,7 +27,7 @@ The Snap Store version of Discord is known to have issues with DiscordRPC.
 <details>
 <summary>Permissions</summary>
 
-Ensure that you are running Discord on a level that is below Apple Music Electron. If Discord is being elevated, Apple Music Electron will be unable to connect.
+Ensure that you are running Discord on a level that is below Cider. If Discord is being elevated, Cider will be unable to connect.
 </details>
 
 ***
