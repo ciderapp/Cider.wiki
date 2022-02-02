@@ -1,4 +1,3 @@
-# Troubleshooting
 Troubleshooting can be done in a series of ways. Below is a list of the current methods you can troubleshoot issues with the application.
 
 ## **Clean Installation**
