@@ -16,20 +16,20 @@ Install the required applications and run the commands shown below. Before you b
 
 ***
 
-### Required Applications:
+#### Required Applications:
 * [Node.js](https://nodejs.org/) (_Version 14 or later_)
 * [Yarn](https://yarnpkg.com/) (_Optional - npm can be used._)
 * [Git](https://git-scm.com/) (_Necessary for Cloning_)
 * [windows-build-tools](https://github.com/nodejs/node-gyp#on-windows) (_Should be installed with Node.js through the chocolatey package manager. If you encounter issues related to Visual Studio or VS19, use this guide._)
 ***
 
-### Compiling Commands:
+#### Compiling Commands:
 Firstly, choose which branch you want to compile from. The main branch is stable, and will not get constant updates. The develop branch is what the developers actively work on and can occasionally break. Run the command of your chosen branch below. This will clone the repository so you have local access to it.
-#### Main Branch
+##### Main Branch
 ```
 git clone https://github.com/ciderapp/Cider.git
 ```
-#### Development Branch
+##### Development Branch
 ```
 git clone --branch develop https://github.com/ciderapp/Cider.git
 ```
@@ -56,19 +56,19 @@ Install the required applications and run the commands shown below. Before you b
 
 ***
 
-### Required Applications:
+#### Required Applications:
 * [Node.js](https://nodejs.org/) (_Version 14 or later_)
 * [Yarn](https://yarnpkg.com/) (_Optional - npm can be used._)
 * [Git](https://git-scm.com/) (_Necessary for Cloning_)
 ***
 
-### Compiling Commands:
+#### Compiling Commands:
 Firstly, choose which branch you want to compile from. The main branch is stable, and will not get constant updates. The develop branch is what the developers actively work on and can occasionally break. Run the command of your chosen branch below. This will clone the repository so you have local access to it.
-#### Main Branch
+##### Main Branch
 ```
 git clone https://github.com/ciderapp/Cider.git
 ```
-#### Development Branch
+##### Development Branch
 ```
 git clone --branch develop https://github.com/ciderapp/Cider.git
 ```
