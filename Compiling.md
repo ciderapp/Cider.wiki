@@ -8,6 +8,8 @@ Follow the guide associated with your operating system.
 <details>
 <summary>Compiling on Windows-based Operating Systems</summary>
 
+### Compiling on Windows-based Operating Systems
+
 ***
 
 Install the required applications and run the commands shown below. Before you begin, open Windows Terminal/Powershell/CMD in a directory where it's safe to clone the repository.
@@ -45,6 +47,8 @@ If that command works successfully, the build has succeeded and you may find the
 
 <details>
 <summary>Compiling on Unix-like Operating Systems (macOS / Linux)</summary>
+
+### Compiling on Unix-like Operating Systems (macOS / Linux)
 
 ***
 
