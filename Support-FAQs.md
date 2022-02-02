@@ -15,11 +15,23 @@ For those who are using Linux and intend on using a script to display song infor
 
 #### Why is my Discord RPC status not appearing?
 
-Firstly, check to make sure Game Activity is turned on in the Discord settings, in the Activity status category.
+Try the following if Discord Rich Presence is not appearing on Discord.
 
 <details>
-<summary>Snap Store Issues</summary
+<summary>Activity Status Message</summary>
 
+***
+Make sure that 'Display current activity as a status message' is enabled in your Activity Status category in the Discord settings.
+Cider will not appear as a game, so do not manually add it.
+
+![Discord Activity Status Message](https://i.imgur.com/3znfOMh.png)
+
+</details>
+
+<details>
+<summary>Snapcraft Store Issues</summary>
+
+***
 If you are using Discord from the Snap Store, you are advised to install from a different source (Discords Website or using another package manager).
 The Snap Store version of Discord is known to have issues with DiscordRPC.
 </details>
@@ -27,7 +39,9 @@ The Snap Store version of Discord is known to have issues with DiscordRPC.
 <details>
 <summary>Permissions</summary>
 
+***
 Ensure that you are running Discord on a level that is below Cider. If Discord is being elevated, Cider will be unable to connect.
+Furthermore, **ensure that Discord is started first**. Cider has to connect to Discord and this is only done on Cider's launch. So make sure Discord is started before Cider.
 </details>
 
 ***
