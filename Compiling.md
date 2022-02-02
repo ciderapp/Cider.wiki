@@ -1,4 +1,4 @@
-| ⚠️ | **Please read the support disclaimer before continuing.** | ⚠️ |
+| ⚠️ | **Please read the [support disclaimer](https://github.com/ciderapp/Cider/wiki/Support-Disclaimer) before continuing.** | ⚠️ |
 |-------------  |-------------  |-------------  |
 
 
