@@ -19,6 +19,15 @@
 * `author` - Theme authors
 * `github_repo` - The source repository of the theme, this is required for Cider to automatically update the theme.  Formatted `<owner>/<repo_name>`
 
+### Using Resources in Themes (Images, Fonts, etc.)
+Resources in the theme can be accessed by their filenames in the theme folder.
+
+Examples: 
+
+`background: url("my_image.png")`
+
+`@import url('another_less_file.less')`
+
 ### Publishing to GitHub
 Once you have completed your theme its time to publish!
 Create a new repository for the theme and upload the files in the same structure as [the starter template](https://github.com/ciderapp/CiderThemeTemplate).
