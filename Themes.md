@@ -19,6 +19,12 @@
 * `author` - Theme authors
 * `github_repo` - The source repository of the theme, this is required for Cider to automatically update the theme.  Formatted `<owner>/<repo_name>`
 
+### Publishing to GitHub
+Once you have completed your theme its time to publish!
+Create a new repository for the theme and upload the files in the same structure as [the starter template](https://github.com/ciderapp/CiderThemeTemplate).
+
+To have the theme indexed into Cider's built in theme explorer, add `cidermusictheme` as a topic on the repository. (not yet, implemented however adding this now can be done to future proof the theme.)
+
 ## Creating a theme (basic)
 * If one does not already exist, create a new theme directory in the user data folder.
   * **Windows:** `%appdata%/Cider/themes`
