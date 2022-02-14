@@ -32,7 +32,9 @@ Examples:
 Once you have completed your theme its time to publish!
 Create a new repository for the theme and upload the files in the same structure as [the starter template](https://github.com/ciderapp/CiderThemeTemplate).
 
-To have the theme indexed into Cider's built in theme explorer, add `cidermusictheme` as a topic on the repository. (not yet, implemented however adding this now can be done to future proof the theme.)
+To have the theme indexed into Cider's built in theme explorer, add `cidermusictheme` as a topic on the repository.
+
+Themes from GitHub in Cider will display the repos README.md file within the Explore Themes on GitHub page.
 
 ## Creating a theme (basic)
 * If one does not already exist, create a new theme directory in the user data folder.
