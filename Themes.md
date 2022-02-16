@@ -34,7 +34,7 @@ Create a new repository for the theme and upload the files in the same structure
 
 To have the theme indexed into Cider's built in theme explorer, add `cidermusictheme` as a topic on the repository.
 
-Themes from GitHub in Cider will display the repos README.md file within the Explore Themes on GitHub page.
+Themes from GitHub in Cider will display the repos README.md file within the Explore Themes on GitHub page, so be sure to include some screenshots showing off your theme.
 
 ## Creating a theme (basic)
 * If one does not already exist, create a new theme directory in the user data folder.
