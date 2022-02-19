@@ -3,6 +3,9 @@ Step by step:
 * Create a plugins folder in the Cider user data directory named `plugins`
 * Create a folder for your plugin
 * In this folder run `npm init` and fill in the plugin information
+
+Plugins are first loaded with the `index.js` entry file.
+
 <details>
 <summary markdown="span">PluginEnv</summary>
 
@@ -17,8 +20,73 @@ When plugins are loaded in Cider the `constructor()` in the plugin class is pass
 </details>
 
 <details>
+<summary markdown="span">Load a front end plugin</summary>
+
+To load a front end plugin (typically named `index.frontend.js`) from `index.js`
+`PluginEnv.utils.loadJSFrontend(path: string)` is used.
+
+Example: `PluginEnv.utils.loadJSFrontend(path.join(PluginEnv.dir, "index.frontend.js"))`
+
+</details>
+
+<details>
 <summary markdown="span">Accessing static resources from the renderer</summary>
 
 Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:dirName/:file` this resolves to `http://localhost:{port}/plugins/:dirName/:file`
 
 </details>
+
+<details>
+<summary markdown="span">utils</summary>
+
+* `getPath(path: string)` - Returns path used by Cider by name.
+  * srcPath
+  * rendererPath
+  * mainPath
+  * resourcePath
+  * i18nPath
+  * ciderCache
+  * themes
+  * plugins
+* `getLocale(language: string, key: string)`
+  * Fetches the i18n locale for the given language.
+* `getStoreValue(key: string)`
+  * Gets a store value
+* `getStore()`
+  * Returns store
+* `setStoreValue(key: string, value: any)`
+  * Sets a store value
+* `getWindow()`
+  * Gets the renderer window
+* `loadJSFrontend(path: string)`
+  * Loads a JavaScript file into the renderer, this is the main method of loading front end plugins.
+* `playback.` - Controls playback
+  * `.play()` - Play
+  * `.pause()` - Pause
+  * `.playPause()` - Toggles playback
+  * `.next()` - Next track in queue
+  * `.previous()` - Previous track in queue
+
+</details>
+
+<details>
+<summary markdown="span">Built in events</summary>
+
+Cider plugins support these methods by default, however more can be made with the use of ipcMain and ipcRenderer
+
+* `onReady(win)` - (Required) Executes when the back end is ready
+* `onRendererReady()` - Executes when the renderer has finished loading (app.init())
+* `onPlaybackStateDidChange(attributes)` - Executes when playback state changes, passes song attributes
+* `onNowPlayingItemDidChange(attributes)` - Executes when song changes, passes song attributes
+* `onBeforeQuit` - Executes before Cider quits
+
+</details>
+
+## Resources
+[General Electron Documentation](https://www.electronjs.org/docs/latest/api/app)
+
+[BrowserWindow](https://www.electronjs.org/docs/latest/api/browser-window)
+
+[IPC Main](https://www.electronjs.org/docs/latest/api/ipc-main)
+
+[IPC Renderer](https://www.electronjs.org/docs/latest/api/ipc-renderer)
