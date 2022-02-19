@@ -1,4 +1,4 @@
-## Creating a theme (WIP)
+## Creating a theme
 * If one does not already exist, create a new theme directory in the user data folder.
   * **Windows:** `%appdata%/Cider/themes`
   * **Mac:** `~/Library/Application Support/Cider/themes`
