@@ -42,14 +42,14 @@ Additional resources in the plugins such as images and other files can be access
 <summary markdown="span">utils</summary>
 
 * `getPath(path: string)` - Returns path used by Cider by name.
-  * srcPath
-  * rendererPath
-  * mainPath
-  * resourcePath
-  * i18nPath
-  * ciderCache
-  * themes
-  * plugins
+  * `srcPath` - src/ folder
+  * `rendererPath` - renderer/ folder
+  * `mainPath` - main/ path
+  * `resourcePath` - resources/ path
+  * `i18nPath` - i18n/ path
+  * `ciderCache` - Cider cache path
+  * `themes` - Themes
+  * `plugins` - Plugins
 * `getLocale(language: string, key: string)`
   * Fetches the i18n locale for the given language.
 * `getStoreValue(key: string)`
