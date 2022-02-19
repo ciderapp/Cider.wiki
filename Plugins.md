@@ -4,4 +4,4 @@
 
 ## Publishing to GitHub
 
-# References
+# Resources
