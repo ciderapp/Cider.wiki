@@ -15,3 +15,10 @@ When plugins are loaded in Cider the `constructor()` in the plugin class is pass
   * `dirName` - Plugin directory name
 
 </details>
+
+<details>
+<summary markdown="span">Accessing static resources from the renderer</summary>
+
+Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:dirName/:file` this resolves to `http://localhost:{port}/plugins/:dirName/:file`
+
+</details>
