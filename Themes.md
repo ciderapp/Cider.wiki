@@ -36,15 +36,6 @@ To have the theme indexed into Cider's built in theme explorer, add `cidermusict
 
 Themes from GitHub in Cider will display the repos README.md file within the Explore Themes on GitHub page, so be sure to include some screenshots showing off your theme.
 
-## Creating a theme (basic)
-* If one does not already exist, create a new theme directory in the user data folder.
-  * **Windows:** `%appdata%/Cider/themes`
-  * **Mac:** `~/Library/Application Support/Cider/themes`
-  * **Linux:** `~/.config/Cider/themes`
-* Create a `theme.less` file with the name of the theme.
-* In Cider, select the theme in the settings.
-* To enable hot reloading for the theme, open the DevTools and enter `less.watch()` in the console.
-
 ## Resources
 * The default styles.less can be found in: [src/renderer/style.less](https://github.com/ciderapp/Cider/tree/main/src/renderer/style.less)
 * [Less.js documentation](https://lesscss.org/)
