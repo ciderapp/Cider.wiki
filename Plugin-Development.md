@@ -1,3 +1,5 @@
+_This doc is subject to change, plugins are still in early development_
+
 # Getting Started
 Step by step:
 * Create a plugins folder in the Cider user data directory named `plugins`
@@ -79,6 +81,23 @@ Cider plugins support these methods by default, however more can be made with th
 * `onPlaybackStateDidChange(attributes)` - Executes when playback state changes, passes song attributes
 * `onNowPlayingItemDidChange(attributes)` - Executes when song changes, passes song attributes
 * `onBeforeQuit` - Executes before Cider quits
+
+</details>
+
+<details>
+<summary markdown="span">Renderer Helpers</summary>
+
+* `CiderFrontAPI.*`
+<details>
+<summary>Objects</summary>
+
+* `MenuEntry`
+  * `id` - Entry ID for querying
+  * `name` - The entry text
+  * `onClick` - On click event
+</details>
+
+* `AddMenuEntry(entry: CiderFrontAPI.Objects.MenuEntry)` - Add an entry to the Cider menu
 
 </details>
 
