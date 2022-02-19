@@ -83,6 +83,8 @@ Cider plugins support these methods by default, however more can be made with th
 </details>
 
 ## Resources
+[Example Plugin](https://github.com/ciderapp/plugin-schema-poc/tree/main/v2_plugin)
+
 [General Electron Documentation](https://www.electronjs.org/docs/latest/api/app)
 
 [BrowserWindow](https://www.electronjs.org/docs/latest/api/browser-window)
