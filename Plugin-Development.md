@@ -119,3 +119,15 @@ Plugins from GitHub in Cider will display the repos README.md file within the Ex
 [IPC Main](https://www.electronjs.org/docs/latest/api/ipc-main)
 
 [IPC Renderer](https://www.electronjs.org/docs/latest/api/ipc-renderer)
+
+## Unsorted Quirks and Features
+These are some unsorted quirks and features about Cider that will be moved later
+
+* Cider is built with the following frameworks and technologies
+  * Electron
+  * Vue 2
+  * Express
+  * EJS
+  * Some components from Bootstrap 5 (mainly grids and modals)
+  * Bootbox
+  * Notyf
