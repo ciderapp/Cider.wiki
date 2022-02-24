@@ -8,16 +8,18 @@ Step by step:
 
 Plugins are first loaded with the `index.js` entry file.
 
+### Backend Development
+
 <details>
 <summary markdown="span">PluginEnv</summary>
 
 When plugins are loaded in Cider the `constructor()` in the plugin class is passed a `PluginEnv` object, this object contains:
-  * `app` - The Electron app
-  * `store` - Electron Store
-  * `utils` - Cider utils
-  * `win` - The renderer window
-  * `dir` - Path to the plugin directory
-  * `dirName` - Plugin directory name
+* `app` - The Electron app
+* `store` - Electron Store
+* `utils` - Cider utils
+* `win` - The renderer window
+* `dir` - Path to the plugin directory
+* `dirName` - Plugin directory name
 
 </details>
 
@@ -42,32 +44,32 @@ Additional resources in the plugins such as images and other files can be access
 <summary markdown="span">utils</summary>
 
 * `getPath(path: string)` - Returns path used by Cider by name.
-  * `srcPath` - src/ folder
-  * `rendererPath` - renderer/ folder
-  * `mainPath` - main/ path
-  * `resourcePath` - resources/ path
-  * `i18nPath` - i18n/ path
-  * `ciderCache` - Cider cache path
-  * `themes` - Themes
-  * `plugins` - Plugins
+    * `srcPath` - src/ folder
+    * `rendererPath` - renderer/ folder
+    * `mainPath` - main/ path
+    * `resourcePath` - resources/ path
+    * `i18nPath` - i18n/ path
+    * `ciderCache` - Cider cache path
+    * `themes` - Themes
+    * `plugins` - Plugins
 * `getLocale(language: string, key: string)`
-  * Fetches the i18n locale for the given language.
+    * Fetches the i18n locale for the given language.
 * `getStoreValue(key: string)`
-  * Gets a store value
+    * Gets a store value
 * `getStore()`
-  * Returns store
+    * Returns store
 * `setStoreValue(key: string, value: any)`
-  * Sets a store value
+    * Sets a store value
 * `getWindow()`
-  * Gets the renderer window
+    * Gets the renderer window
 * `loadJSFrontend(path: string)`
-  * Loads a JavaScript file into the renderer, this is the main method of loading front end plugins.
+    * Loads a JavaScript file into the renderer, this is the main method of loading front end plugins.
 * `playback.` - Controls playback
-  * `.play()` - Play
-  * `.pause()` - Pause
-  * `.playPause()` - Toggles playback
-  * `.next()` - Next track in queue
-  * `.previous()` - Previous track in queue
+    * `.play()` - Play
+    * `.pause()` - Pause
+    * `.playPause()` - Toggles playback
+    * `.next()` - Next track in queue
+    * `.previous()` - Previous track in queue
 
 </details>
 
@@ -84,6 +86,8 @@ Cider plugins support these methods by default, however more can be made with th
 
 </details>
 
+### Frontend Development
+
 <details>
 <summary markdown="span">Renderer Helpers</summary>
 
@@ -92,13 +96,34 @@ Cider plugins support these methods by default, however more can be made with th
 <summary>Objects</summary>
 
 * `MenuEntry`
-  * `id` - Entry ID for querying
-  * `name` - The entry text
-  * `onClick` - On click event
+    * `id` - Entry ID for querying
+    * `name` - The entry text
+    * `onClick` - On click event
 </details>
 
 * `AddMenuEntry(entry: CiderFrontAPI.Objects.MenuEntry)` - Add an entry to the Cider menu
 
+</details>
+
+<details>
+<summary>CiderAudio</summary>
+
+__Note: CiderAudio requires Advanced Audio Functionality to be enabled in the app settings.__
+
+Cider features a custom audio stack, available in the renderer. 
+
+
+* `CiderAudio.context` - Primary AudioContext
+* `CiderAudio.source` - Audio Source
+
+CiderAudio contains the following nodes:
+* `CiderAudio.audioNodes.gainNode` - Main gain node
+* `CiderAudio.audioNodes.spatialNode` - Used by audio spatialization
+* `CiderAudio.audioNodes.audioBands` - Used by EQ
+* `CiderAudio.audioNodes.vibrantbassNode` - Used to deliver vibrant bass functionality
+* `CiderAudio.audioNodes.llpw` - Used by ...
+* `CiderAudio.audioNodes.llpwEnabled` - Used by ...
+* `CiderAudio.audioNodes.analogWarmth` - Used by ...
 </details>
 
 ### Publishing to GitHub
@@ -124,11 +149,11 @@ Plugins from GitHub in Cider will display the repos README.md file within the Ex
 These are some unsorted quirks and features about Cider that will be moved later
 
 * Cider is built with the following frameworks and technologies
-  * Electron
-  * Vue 2
-  * Express
-  * EJS
-  * MusicKit.js
-  * Some components from Bootstrap 5 (mainly grids and modals)
-  * Bootbox
-  * Notyf
+    * Electron
+    * Vue 2
+    * Express
+    * EJS
+    * MusicKit.js
+    * Some components from Bootstrap 5 (mainly grids and modals)
+    * Bootbox
+    * Notyf
