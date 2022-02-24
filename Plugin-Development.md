@@ -110,7 +110,7 @@ Cider plugins support these methods by default, however more can be made with th
 
 __Note: CiderAudio requires Advanced Audio Functionality to be enabled in the app settings.__
 
-Cider features a custom audio stack, available in the renderer. 
+Cider features a custom audio stack, available in the renderer.
 
 
 * `CiderAudio.context` - Primary AudioContext
@@ -121,9 +121,22 @@ CiderAudio contains the following nodes:
 * `CiderAudio.audioNodes.spatialNode` - Used by audio spatialization
 * `CiderAudio.audioNodes.audioBands` - Used by EQ
 * `CiderAudio.audioNodes.vibrantbassNode` - Used to deliver vibrant bass functionality
-* `CiderAudio.audioNodes.llpw` - Used by ...
-* `CiderAudio.audioNodes.llpwEnabled` - Used by ...
-* `CiderAudio.audioNodes.analogWarmth` - Used by ...
+* `CiderAudio.audioNodes.llpw` - Used by Cider Adrenaline Processor (CAP)
+* `CiderAudio.audioNodes.analogWarmth` - Used by Analog Warmth
+
+### audio.js explained
+https://github.com/ciderapp/Cider/blob/develop/src/renderer/audio/audio.js
+
+CiderAudio initializes with `CiderAudio.hierarchical_loading()`
+Inside the loading process, all audioNodes are cleared and re-initialized and chained based on what the user has enabled.
+The designed hierarchy for loading audio functions is as follows:
+
+* `h1 item` - AudioBand (final output)
+* `h2 item 1` - AudioBands vibrantbass_h2_1() (vibrant bass node)
+* `h2 item 2` - llpw_h2_2() (CiderAudio.audioNodes.llpw)
+* `h2 item 3` - analogWarmth_h2_3() (CiderAudio.audioNodes.analogWarmth)
+* Spatial Node is always the last node in the chain
+
 </details>
 
 ### Publishing to GitHub
