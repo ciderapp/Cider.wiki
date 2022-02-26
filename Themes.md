@@ -9,7 +9,7 @@
     * `theme.json` - Contains several properties for your theme
   * You can clone a starter template from here: [Theme Starter Template](https://github.com/ciderapp/CiderThemeTemplate)
 * In Cider, select the theme in the settings.
-* To enable hot reloading for the theme, open the DevTools and enter `less.watch()` in the console.
+* Cider has automatic hot reloading for themes in the userdata folder.
 
 ### Theme definitions (theme.json)
 `theme.json` files require the following properties:
