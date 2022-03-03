@@ -168,5 +168,6 @@ These are some unsorted quirks and features about Cider that will be moved later
     * EJS
     * MusicKit.js
     * Some components from Bootstrap 5 (mainly grids and modals)
+    * Bootstrap Vue
     * Bootbox
     * Notyf
