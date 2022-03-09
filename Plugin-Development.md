@@ -34,27 +34,6 @@ Example: `PluginEnv.utils.loadJSFrontend(path.join(PluginEnv.dir, "index.fronten
 </details>
 
 <details>
-<summary markdown="span">Accessing static resources from the renderer</summary>
-
-Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:packageName/:file` this resolves to `http://localhost:{port}/plugins/:packageName/:file`
-
-`:packageName` refers to the `name` property in package.json for the plugin.
-
-</details>
-
-
-<details>
-<summary markdown="span">Importing Custom Styhesheets</summary>
-
-Example: 
-
-`CiderFrontAPI.StyleSheets.Add("./plugins/:packageName/mystylesheet.less")`
-
-`:packageName` refers to the `name` property in package.json for the plugin.
-
-</details>
-
-<details>
 <summary markdown="span">utils</summary>
 
 * `getPath(path: string)` - Returns path used by Cider by name.
@@ -117,9 +96,31 @@ Cider plugins support these methods by default, however more can be made with th
 
 * `AddMenuEntry(entry: CiderFrontAPI.Objects.MenuEntry)` - Add an entry to the Cider menu
 * `StyleSheets`
-  - Add(href: string) - Load a `.less` stylesheet from a URL
+    - Add(href: string) - Load a `.less` stylesheet from a URL
 
 </details>
+
+<details>
+<summary markdown="span">Accessing static resources from the renderer</summary>
+
+Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:packageName/:file` this resolves to `http://localhost:{port}/plugins/:packageName/:file`
+
+`:packageName` refers to the `name` property in package.json for the plugin.
+
+</details>
+
+
+<details>
+<summary markdown="span">Importing Custom Styhesheets</summary>
+
+Example:
+
+`CiderFrontAPI.StyleSheets.Add("./plugins/:packageName/mystylesheet.less")`
+
+`:packageName` refers to the `name` property in package.json for the plugin.
+
+</details>
+
 
 <details>
 <summary>CiderAudio</summary>
