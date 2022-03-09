@@ -36,7 +36,9 @@ Example: `PluginEnv.utils.loadJSFrontend(path.join(PluginEnv.dir, "index.fronten
 <details>
 <summary markdown="span">Accessing static resources from the renderer</summary>
 
-Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:dirName/:file` this resolves to `http://localhost:{port}/plugins/:dirName/:file`
+Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:packageName/:file` this resolves to `http://localhost:{port}/plugins/:packageName/:file`
+
+`:packageName` refers to the `name` property in package.json for the plugin.
 
 </details>
 
