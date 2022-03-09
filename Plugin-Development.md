@@ -101,6 +101,14 @@ Cider plugins support these methods by default, however more can be made with th
 </details>
 
 <details>
+<summary markdown="span">Registering a Vue component as a page</summary>
+
+Registering a Vue component is done by adding `plugin.` to the front of the component name.
+Pages can then be loaded with `app.appRoute("plugin/<component name without plugin.>")`
+
+</details>
+
+<details>
 <summary markdown="span">Accessing static resources from the renderer</summary>
 
 Additional resources in the plugins such as images and other files can be accessed with methods like `fetch()` from `./plugins/:packageName/:file` this resolves to `http://localhost:{port}/plugins/:packageName/:file`
