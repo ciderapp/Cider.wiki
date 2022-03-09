@@ -42,6 +42,17 @@ Additional resources in the plugins such as images and other files can be access
 
 </details>
 
+
+<details>
+<summary markdown="span">Importing Custom Styhesheets</summary>
+
+Example: 
+`CiderFrontAPI.StyleSheets.Add("./plugins/:packageName/mystylesheet.less")`
+
+`:packageName` refers to the `name` property in package.json for the plugin.
+
+</details>
+
 <details>
 <summary markdown="span">utils</summary>
 
@@ -104,6 +115,8 @@ Cider plugins support these methods by default, however more can be made with th
 </details>
 
 * `AddMenuEntry(entry: CiderFrontAPI.Objects.MenuEntry)` - Add an entry to the Cider menu
+* `StyleSheets`
+  - Add(href: string) - Load a `.less` stylesheet from a URL
 
 </details>
 
