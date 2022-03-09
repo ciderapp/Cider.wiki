@@ -47,6 +47,7 @@ Additional resources in the plugins such as images and other files can be access
 <summary markdown="span">Importing Custom Styhesheets</summary>
 
 Example: 
+
 `CiderFrontAPI.StyleSheets.Add("./plugins/:packageName/mystylesheet.less")`
 
 `:packageName` refers to the `name` property in package.json for the plugin.
