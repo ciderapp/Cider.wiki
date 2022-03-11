@@ -9,7 +9,7 @@ The location of your application data varies depending on your operating system.
 
 #### MPRIS Integration Information
 
-For those who are using Linux and intend on using a script to display song information, you can utilise the ACider MPRIS integration with the `org.mpris.MediaPlayer2.Cider` or Cider identifier. If you wish to find out more about MPRIS, visit the [arch wiki page](https://wiki.archlinux.org/title/MPRIS).
+For those who are using Linux and intend on using a script to display song information, you can utilise the ACider MPRIS integration with the `org.mpris.MediaPlayer2.cider` or cider identifier. If you wish to find out more about MPRIS, visit the [arch wiki page](https://wiki.archlinux.org/title/MPRIS).
 
 ***
 
