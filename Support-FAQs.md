@@ -50,3 +50,15 @@ Furthermore, **ensure that Discord is started first**. Cider has to connect to D
 
 If you experience issues when running Cider on the Linux Wayland Desktop Server, pass the following arguments when launching the app:
 `--enable-features=UseOzonePlatform --ozone-platform=wayland`
+
+***
+
+Cannot Cast on my Network (Windows)
+
+For issues when attempting to cast your music, do the following:
+1. Open Control Panel
+2. Click Network and Internet
+3. Click Network and Sharing centre
+4. Click Change Advanced Sharing Settings on the left-hand side
+5. Expand the Guest or Public list and turn on both options.
+6. Restart your PC
