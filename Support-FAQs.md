@@ -53,7 +53,7 @@ If you experience issues when running Cider on the Linux Wayland Desktop Server,
 
 ***
 
-Cannot Cast on my Network (Windows)
+#### Cannot Cast on my Network (Windows)
 
 For issues when attempting to cast your music, do the following:
 1. Open Control Panel
