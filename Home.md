@@ -48,3 +48,7 @@ This wiki contains a knowledge base of any information you may require when usin
 ### Disclaimer
 *This project is NOT affiliated with Apple in any way shape or form. The project is open source and free to use (with an Apple Music subscription)
 for any legal concerns contact me at <a href="mailto:cryptofyre@cryptofyre.org">cryptofyre@cryptofyre.org</a>.*
+
+### Insight
+_its cool_
+[![CircleCI](https://dl.circleci.com/insights-snapshot/gh/ciderapp/Cider/main/build_and_release/badge.svg?window=30d)](https://app.circleci.com/insights/github/ciderapp/Cider/workflows/build_and_release/overview?branch=main&reporting-window=last-30-days&insights-snapshot=true)
